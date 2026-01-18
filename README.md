@@ -2,8 +2,6 @@
 **Powered by AutoGen + OpenAI GPT-4.1**
 
 
-🌐 **[View Live Application](https://ai-code-reviewer-council.vercel.app/)**
-
 > **Transform your code review process with AI. Enter any GitHub pull request and get instant, expert-level feedback from a council of AI agents — security, performance, style, and architecture — all synthesized into one actionable verdict.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -277,9 +275,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-
-
-[Live Demo](https://ai-code-reviewer-council.vercel.app/) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
